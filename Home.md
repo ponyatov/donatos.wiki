@@ -1,5 +1,5 @@
 #  donatos
-## Donat-powered Knowledge Database infrastructure
+## Donate-powered Knowledge Database infrastructure
 
 github: https://github.com/ponyatov/donatos/
 
